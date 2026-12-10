@@ -5,114 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Human Data Collection in the Age of AI — Inaugural SIG Meeting, Copenhagen</title>
 <meta name="description" content="Inaugural meeting of the Special Interest Group for Human Data Collection in the Age of AI. Two-day workshop in Copenhagen, 4–5 March 2027 (tentative).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hdc-sig.github.io/">
+<meta property="og:title" content="Human Data Collection in the Age of AI — Inaugural SIG Meeting">
+<meta property="og:description" content="A new special interest group connecting researchers who work with human data. Two-day workshop in Copenhagen, 4–5 March 2027 (tentative).">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230E1322'/%3E%3Ccircle cx='8' cy='8' r='3.4' fill='%23EF7B6C'/%3E%3Ccircle cx='16' cy='8' r='3.4' fill='%2343B89A'/%3E%3Ccircle cx='8' cy='16' r='3.4' fill='%23F0B44C'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%236C93E8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0E1322;--panel:#172036;--line:#2A3550;--text:#EEF1F7;--muted:#A3ADC6;--soft:#C9D0E2;--rose:#EF7B6C;--teal:#43B89A;--ochre:#F0B44C;--lav:#6C93E8}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
-a{color:var(--teal)}a:hover{color:var(--ochre)}
-.wrap{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px}
-.display{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.03em;margin:0}
-.mono{font-family:'JetBrains Mono',monospace}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.btn{display:inline-block;text-decoration:none;border-radius:999px;font-weight:600;transition:transform .15s ease}
-.btn:hover{transform:translateY(-2px)}
-.sec{padding-top:64px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px}
-.sec h2,.big{font-size:50px;line-height:1.02}
-header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
-.logo-dots{display:grid;grid-template-columns:repeat(2,10px);gap:4px}
-.logo-dots i{width:10px;height:10px;border-radius:50%}
-nav{display:flex;flex-wrap:wrap;gap:4px;font-size:15px;font-weight:500}
-nav a{color:var(--text);text-decoration:none;padding:12px 14px}
-.hero{padding-top:56px;padding-bottom:72px;align-items:center}
-.hero h1{font-size:80px;line-height:.96;letter-spacing:-.035em}
-.chips{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
-.deck{position:relative;height:440px}
-.back,.finding{position:absolute;inset:0;border-radius:28px;transition:background .5s}
-.finding{color:var(--ink);padding:34px;display:flex;flex-direction:column;gap:18px;transition:background .5s,opacity .3s}
-.finding.fade{opacity:0}
-.fhead{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
-.fq{border:1.5px solid var(--ink);padding:5px 10px;border-radius:6px}
-.fbig{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:76px;line-height:.95;letter-spacing:-.04em}
-.ftext{margin:0;font-size:20px;line-height:1.45;font-weight:500;flex-grow:1}
-.fcite{color:var(--ink);font-size:14px;text-underline-offset:3px}
-.fcite:hover{color:var(--ink)}
-.pip{width:12px;height:12px;border-radius:999px;border:0;padding:0;cursor:pointer;background:#3A4766;transition:width .3s,background .3s}
-.pip[aria-current="true"]{width:28px;background:var(--text)}
-.arrow{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--text);font-size:18px;cursor:pointer}
-.marquee{background:var(--ochre);color:var(--ink);padding:16px 0;transform:rotate(-1deg);margin:16px -20px;white-space:nowrap;overflow:hidden}
-.marq{display:inline-flex;gap:40px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;animation:drift 44s linear infinite}
-.marq b{color:#B5402F}
-@keyframes drift{to{transform:translateX(-50%)}}
-.grid{display:grid;gap:18px}
-.card{border-radius:28px;padding:28px;min-height:280px;display:flex;flex-direction:column;gap:14px;color:var(--ink);transition:transform .25s ease}
-.card:hover{transform:translateY(-5px)}
-.card h3{font-family:'Space Grotesk',sans-serif;font-size:25px;line-height:1.12;letter-spacing:-.02em;margin:0}
-.card p{margin:0;font-size:16px;line-height:1.5}
-.tabs{display:flex;gap:6px;background:var(--panel);padding:6px;border-radius:999px}
-.tabs button{min-height:44px;border:0;border-radius:999px;padding:0 18px;font:600 14px Inter,sans-serif;cursor:pointer;background:transparent;color:var(--soft)}
-.tabs button[aria-selected="true"]{background:var(--text);color:var(--ink)}
-.prog{border-top:1.5px solid var(--line)}
-.prow{display:grid;grid-template-columns:160px minmax(0,1fr) auto;gap:24px;align-items:center;padding:22px 4px;border-bottom:1.5px solid var(--line)}
-.prow .t{font-size:22px;font-family:'Space Grotesk',sans-serif;font-weight:700}
-.prow .d{font-size:15px;color:var(--muted);line-height:1.5}
-.tag{justify-self:start;font-family:'JetBrains Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding:6px 12px;border-radius:6px;color:var(--ink)}
-.box{background:var(--panel);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:10px}
-.box .h{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;line-height:1.15}
-.box .s{font-size:15px;color:var(--muted);line-height:1.5}
-.info{background:var(--panel);border:1.5px solid var(--line);border-radius:32px;padding:44px;display:flex;flex-direction:column;gap:32px}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.fact{display:flex;flex-direction:column;gap:8px}
-.fact .h{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.2}
-.fact .s{font-size:15px;color:var(--muted);line-height:1.5}
-.avatar{width:72px;height:72px;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:var(--ink)}
-footer{border-top:1.5px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px;color:var(--muted);padding-top:32px;padding-bottom:32px}
-@media (prefers-reduced-motion:reduce){.marq{animation:none}.finding{transition:none}.card:hover,.btn:hover{transform:none}html{scroll-behavior:auto}}
-@media (max-width:860px){.info{padding:28px}.four{grid-template-columns:1fr 1fr}.two,.three{grid-template-columns:1fr;gap:32px}.hero h1{font-size:50px}.sec h2,.big{font-size:36px}.prow{grid-template-columns:1fr;gap:8px}.wrap{padding-left:20px;padding-right:20px}.deck{height:480px}.fbig{font-size:56px}.ftext{font-size:18px}.finding{padding:26px}.tabs{flex-wrap:wrap;border-radius:24px}}
-</style>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
 </head>
 <body>
 
 <header class="wrap">
-  <a href="#top" class="logo"><span class="logo-dots" aria-hidden="true"><i style="background:var(--rose)"></i><i style="background:var(--teal)"></i><i style="background:var(--ochre)"></i><i style="background:var(--lav)"></i></span><span class="display" style="font-size:18px;letter-spacing:0">SIG·HDC</span></a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#questions">Questions</a><a href="#program">Program</a><a href="#venue">Venue</a><a href="#people">Organizers</a></nav>
+  <a href="#top" class="logo"><span class="logo-dots" aria-hidden="true"><i class="bg-rose"></i><i class="bg-teal"></i><i class="bg-ochre"></i><i class="bg-lav"></i></span><span class="display logo-text">SIG·HDC</span></a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#questions">Questions</a><a href="#program">Program</a><a href="#venue">When &amp; where</a><a href="#people">Organizers</a></nav>
 </header>
 
 <main>
 <section id="top" class="wrap two hero">
-  <div style="display:flex;flex-direction:column;gap:28px">
+  <div class="hero-copy">
     <div class="chips mono">
-      <span style="background:var(--rose);color:var(--ink);padding:7px 12px;border-radius:6px">Inaugural meeting</span>
-      <span style="border:1.5px solid var(--teal);color:var(--teal);padding:6px 12px;border-radius:6px">4–5 March 2027 · Copenhagen</span>
-      <span style="color:var(--muted);padding:7px 4px">Tentative</span>
+      <span class="chip chip-solid">Inaugural meeting</span>
+      <span class="chip chip-outline">4–5 March 2027 · Copenhagen</span>
+      <span class="chip chip-note">Tentative</span>
     </div>
-    <h1 class="display">Human data<br>collection in<br>the <span style="color:var(--ochre)">age of AI</span></h1>
-    <p style="margin:0;font-size:20px;line-height:1.55;color:var(--soft);max-width:540px">A new special interest group connecting researchers across disciplines who work with human data. We start with a two-day workshop in Copenhagen with 15 researchers from computer and social science.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <a href="#program" class="btn" style="background:var(--teal);color:var(--ink);padding:16px 26px">See the program →</a>
-      <a href="#about" class="btn" style="border:1.5px solid var(--text);color:var(--text);padding:15px 26px">Why this SIG</a>
+    <h1 class="display">Human data<br>collection in<br>the <span class="c-ochre">age of AI</span></h1>
+    <p class="lead">A new special interest group connecting researchers across disciplines who work with human data. We start with a two-day workshop in Copenhagen bringing together researchers from computer and social science.</p>
+    <div class="actions">
+      <a href="#program" class="btn btn-primary">See the program →</a>
+      <a href="#about" class="btn btn-ghost">Why this SIG</a>
     </div>
   </div>
-  <div style="display:flex;flex-direction:column;gap:18px">
+  <div id="carousel" class="carousel" role="region" aria-roledescription="carousel" aria-label="Findings from the literature">
     <div class="deck">
-      <div id="back2" class="back" aria-hidden="true" style="transform:translate(26px,-22px) rotate(4deg);opacity:.55"></div>
-      <div id="back1" class="back" aria-hidden="true" style="transform:translate(13px,-11px) rotate(2deg);opacity:.8"></div>
-      <article id="finding" class="finding" aria-live="polite">
-        <div class="fhead mono"><span id="fpos">From the literature</span><span id="fq" class="fq"></span></div>
-        <span id="fbig" class="fbig"></span>
-        <p id="ftext" class="ftext"></p>
-        <a id="fcite" class="fcite mono" target="_blank" rel="noopener"></a>
+      <div id="back2" class="back back-2 bg-ochre" aria-hidden="true"></div>
+      <div id="back1" class="back back-1 bg-teal" aria-hidden="true"></div>
+      <article id="finding" class="finding bg-rose" aria-live="polite">
+        <div class="fhead mono"><span id="fpos">From the literature</span><span id="fq" class="fq">Q1 · Human data?</span></div>
+        <span id="fbig" class="fbig">Already in the data</span>
+        <p id="ftext" class="ftext">Crowd workers already use LLMs to complete tasks, and many researchers have found LLM-written responses in their own crowdsourced data.</p>
+        <div id="fcites" class="fcites"><a class="fcite mono" href="https://arxiv.org/abs/2306.07899" target="_blank" rel="noopener">Veselovsky, Horta Ribeiro &amp; West (2023) ↗</a><a class="fcite mono" href="https://arxiv.org/abs/2606.04924" target="_blank" rel="noopener">Velutharambath et al. (2026) ↗</a></div>
       </article>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
-      <div id="pips" style="display:flex;gap:8px;align-items:center"></div>
-      <div style="display:flex;gap:8px">
+    <div class="controls">
+      <div id="pips" class="pips"></div>
+      <div class="ctrl-btns">
+        <button id="play" type="button" class="arrow play" aria-label="Pause findings">❚❚</button>
         <button id="prev" type="button" class="arrow" aria-label="Previous finding">←</button>
         <button id="next" type="button" class="arrow" aria-label="Next finding">→</button>
       </div>
@@ -120,51 +61,82 @@ footer{border-top:1.5px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;j
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div id="marq" class="marq"></div></div>
+<div class="ticker" aria-hidden="true"><div class="tick">
+  <span>Human data<i class="bg-rose"></i></span><span>Crowdsourcing<i class="bg-teal"></i></span><span>Annotation<i class="bg-ochre"></i></span><span>Surveys<i class="bg-lav"></i></span><span>Human feedback<i class="bg-rose"></i></span><span>Synthetic participants<i class="bg-teal"></i></span><span>Data quality<i class="bg-ochre"></i></span><span>Research integrity<i class="bg-lav"></i></span>
+  <span>Human data<i class="bg-rose"></i></span><span>Crowdsourcing<i class="bg-teal"></i></span><span>Annotation<i class="bg-ochre"></i></span><span>Surveys<i class="bg-lav"></i></span><span>Human feedback<i class="bg-rose"></i></span><span>Synthetic participants<i class="bg-teal"></i></span><span>Data quality<i class="bg-ochre"></i></span><span>Research integrity<i class="bg-lav"></i></span>
+</div></div>
 
-<section id="about" class="wrap two" style="padding-top:112px;padding-bottom:48px">
-  <div style="display:flex;flex-direction:column;gap:16px">
-    <span class="eyebrow" style="color:var(--rose)">01 — Why this SIG</span>
+<section id="about" class="wrap two about">
+  <div class="sec-head">
+    <span class="eyebrow c-rose">01 — Why this SIG</span>
     <h2 class="display big">Human data is the cornerstone of AI. Generative AI is changing how we collect it.</h2>
   </div>
-  <div style="display:flex;flex-direction:column;gap:18px;font-size:18px;line-height:1.65;color:var(--soft);padding-top:34px">
-    <p style="margin:0">Labeled texts and images, books and social media posts, human feedback for aligning chatbots, survey responses: human data trains AI models and underpins social science research. Collecting it and assessing its quality has always been hard. Now participants use LLMs to write their answers, while researchers try AI interviewers, synthetic “participants” and synthetic training data.</p>
-    <p style="margin:0">Researchers in many fields are starting to study this, but the work is fragmented and there is no shared understanding of the problem. This special interest group brings them together to build that understanding and a roadmap for future research.</p>
+  <div class="about-text">
+    <p>Labeled texts and images, books and social media posts, human feedback for aligning chatbots, survey responses: human data trains AI models and underpins social science research. Collecting it and assessing its quality has always been hard. Now participants use LLMs to write their answers, while researchers try AI interviewers, synthetic “participants” and synthetic training data.</p>
+    <p>Researchers in many fields are starting to study this, but the work is fragmented and there is no shared understanding of the problem. This special interest group brings them together to build that understanding and a roadmap for future research.</p>
   </div>
 </section>
 
 <section id="questions" class="wrap sec">
-  <div style="display:flex;flex-direction:column;gap:16px"><span class="eyebrow" style="color:var(--teal)">02 — Open questions</span><h2 class="display">Four questions we'll tackle</h2></div>
-  <div id="themeGrid" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
-</section>
-
-<section id="program" class="wrap sec" style="gap:28px">
-  <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between">
-    <div style="display:flex;flex-direction:column;gap:16px"><span class="eyebrow" style="color:var(--ochre)">03 — Preliminary program</span><h2 class="display">Two days, from practice to roadmap</h2></div>
-    <div id="tabs" class="tabs" role="tablist" aria-label="Workshop day"></div>
+  <div class="sec-head"><span class="eyebrow c-teal">02 — Open questions</span><h2 class="display">Four questions we'll tackle</h2></div>
+  <div class="grid">
+    <article class="card bg-rose"><span class="mono">01</span><h3>What counts as human data?</h3><p>If AI assists participants’ writing, is the result still human data, and when do we need to detect or prevent such use?</p></article>
+    <article class="card bg-teal"><span class="mono">02</span><h3>How does AI change the humans we collect data from?</h3><p>If generative AI shapes how people write and think, how does that affect survey responses or human-in-the-loop judgments?</p></article>
+    <article class="card bg-ochre"><span class="mono">03</span><h3>Where can AI stand in for humans, and where not?</h3><p>Which tasks, from answering surveys to judging quality, can LLMs take over without losing what makes human data valuable?</p></article>
+    <article class="card bg-lav"><span class="mono">04</span><h3>What is at stake?</h3><p>How do these shifts affect models, research findings and society, and which norms and policies can protect participants and research integrity?</p></article>
   </div>
-  <p id="dayIntro" style="margin:0;font-size:17px;color:var(--muted)"></p>
-  <div id="prog" class="prog" role="tabpanel"></div>
 </section>
 
-<section id="venue" class="wrap" style="padding-top:64px;padding-bottom:64px">
+<section id="program" class="wrap sec program">
+  <div class="program-head">
+    <div class="sec-head"><span class="eyebrow c-ochre">03 — Preliminary program</span><h2 class="display">Two days, from practice to roadmap</h2></div>
+    <div class="tabs" role="tablist" aria-label="Workshop day">
+      <button type="button" role="tab" id="tab-1" aria-controls="day-1" aria-selected="true">Day 1 · Thu 4 March</button>
+      <button type="button" role="tab" id="tab-2" aria-controls="day-2" aria-selected="false" tabindex="-1">Day 2 · Fri 5 March</button>
+    </div>
+  </div>
+
+  <div id="day-1" class="panel" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+    <p>Sharing insights and practices in collecting and using human data.</p>
+    <div class="prog">
+      <div class="prow"><span class="mono">Morning</span><div class="stack-xs"><div class="t">Welcome &amp; introductions</div><span class="d">Why a special interest group, and why now</span></div><span class="tag bg-light">Opening</span></div>
+      <div class="prow"><span class="mono">Morning</span><div class="stack-xs"><div class="t">Lightning talks</div><span class="d">Each participant shares how they collect and use human data and what is changing</span></div><span class="tag bg-rose">Talks</span></div>
+      <div class="prow"><span class="mono">Afternoon</span><div class="stack-xs"><div class="t">Open session</div><span class="d">Selected talks open to the wider local research community</span></div><span class="tag bg-teal">Open</span></div>
+      <div class="prow"><span class="mono">Afternoon</span><div class="stack-xs"><div class="t">Breakout groups</div><span class="d">Small groups dig into the four open questions</span></div><span class="tag bg-ochre">Breakouts</span></div>
+    </div>
+  </div>
+
+  <div id="day-2" class="panel" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+    <p>From shared insights to future scenarios and a roadmap.</p>
+    <div class="prog">
+      <div class="prow"><span class="mono">Morning</span><div class="stack-xs"><div class="t">Future scenarios</div><span class="d">Develop scenarios for how human data collection may change</span></div><span class="tag bg-lav">Scenarios</span></div>
+      <div class="prow"><span class="mono">Morning</span><div class="stack-xs"><div class="t">Mapping implications</div><span class="d">What the scenarios mean for the research community</span></div><span class="tag bg-rose">Discussion</span></div>
+      <div class="prow"><span class="mono">Afternoon</span><div class="stack-xs"><div class="t">Roadmap: research &amp; tools</div><span class="d">The research and tools needed to adapt human data collection to the age of AI</span></div><span class="tag bg-teal">Roadmap</span></div>
+      <div class="prow"><span class="mono">Afternoon</span><div class="stack-xs"><div class="t">Position paper &amp; next steps</div><span class="d">Outline a joint position paper and plan the SIG’s recurring events</span></div><span class="tag bg-ochre">Community</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="venue" class="wrap venue">
   <div class="info">
-    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-      <h2 class="display" style="font-size:40px;line-height:1.05">The inaugural meeting at a glance</h2>
-      <span class="mono" style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--ochre);padding:7px 12px;border-radius:6px">Dates &amp; venue tentative</span>
+    <div class="info-head">
+      <h2 class="display">The inaugural meeting at a glance</h2>
+      <span class="badge mono">Tentative</span>
     </div>
-    <div class="four">
-      <div class="fact"><span class="eyebrow" style="color:var(--rose)">When</span><span class="h">4–5 March 2027</span><span class="s">Two days, just before <a href="https://2027.eacl.org">EACL 2027</a> in Athens</span></div>
-      <div class="fact"><span class="eyebrow" style="color:var(--teal)">Where</span><span class="h">Pioneer Centre for AI (P1)</span><span class="s">Copenhagen, Denmark</span></div>
-      <div class="fact"><span class="eyebrow" style="color:var(--ochre)">Who</span><span class="h">15 invited researchers</span><span class="s">Computer and social science, academia and industry</span></div>
-      <div class="fact"><span class="eyebrow" style="color:var(--lav)">Outcome</span><span class="h">A joint position paper</span><span class="s">A roadmap for the group’s future work</span></div>
+    <div class="facts">
+      <div class="fact"><span class="eyebrow c-rose">When</span><span class="h">4–5 March 2027</span><span class="s">Two days · dates tentative</span></div>
+      <div class="fact"><span class="eyebrow c-teal">Where</span><span class="h">Copenhagen</span><span class="s">Denmark</span></div>
     </div>
   </div>
 </section>
 
-<section id="people" class="wrap sec" style="padding-bottom:96px">
-  <div style="display:flex;flex-direction:column;gap:16px"><span class="eyebrow" style="color:var(--lav)">04 — Organizers</span><h2 class="display">The organizing team</h2></div>
-  <div id="peopleGrid" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
+<section id="people" class="wrap sec people">
+  <div class="sec-head"><span class="eyebrow c-lav">04 — Organizers</span><h2 class="display">The organizing team</h2></div>
+  <div class="grid">
+    <div class="box"><div class="avatar bg-rose" aria-hidden="true">AW</div><div class="stack-xs"><span class="display n">Amelie Wührl</span><span class="s">IT University of Copenhagen, Denmark</span></div></div>
+    <div class="box"><div class="avatar round bg-teal" aria-hidden="true">AV</div><div class="stack-xs"><span class="display n">Aswathy Velutharambath</span><span class="s">KU Leuven, Belgium</span></div></div>
+    <div class="box"><div class="avatar bg-ochre" aria-hidden="true">EB</div><div class="stack-xs"><span class="display n">Elisa Bassignana</span><span class="s">IT University of Copenhagen, Denmark &amp; Bocconi University, Italy</span></div></div>
+  </div>
 </section>
 </main>
 
@@ -172,119 +144,5 @@ footer{border-top:1.5px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;j
   <span>Special Interest Group for Human Data Collection in the Age of AI</span>
   <span>Inaugural meeting · Copenhagen · 4–5 March 2027 (tentative)</span>
 </footer>
-
-<script>
-// ===== Edit content here =====
-const QUESTIONS = [
-  ['#EF7B6C','What counts as human data?','If AI assists participants’ writing, is the result still human data, and when do we need to detect or prevent such use?'],
-  ['#43B89A','How does AI change the humans we collect data from?','If generative AI shapes how people write and think, how does that affect survey responses or human-in-the-loop judgments?'],
-  ['#F0B44C','Where can AI stand in for humans, and where not?','Which tasks, from answering surveys to judging quality, can LLMs take over without losing what makes human data valuable?'],
-  ['#6C93E8','What is at stake?','How do these shifts affect models, research findings and society, and which norms and policies can protect participants and research integrity?']
-];
-// [time slot, title, description, tag, tag colour]
-const DAYS = [
-  { label: 'Day 1 · Thu 4 March', intro: 'Sharing insights and practices in collecting and using human data.', items: [
-    ['Morning','Welcome & introductions','Why a special interest group, and why now','Opening','#EEF1F7'],
-    ['Morning','Lightning talks','Each participant shares how they collect and use human data and what is changing','Talks','#EF7B6C'],
-    ['Afternoon','Open session with P1','Selected talks open to researchers at the Pioneer Centre for AI','Open','#43B89A'],
-    ['Afternoon','Breakout groups','Small groups dig into the four open questions','Breakouts','#F0B44C']
-  ]},
-  { label: 'Day 2 · Fri 5 March', intro: 'From shared insights to future scenarios and a roadmap.', items: [
-    ['Morning','Future scenarios','Develop scenarios for how human data collection may change','Scenarios','#6C93E8'],
-    ['Morning','Mapping implications','What the scenarios mean for the research community','Discussion','#EF7B6C'],
-    ['Afternoon','Roadmap: research & tools','The research and tools needed to adapt human data collection to the age of AI','Roadmap','#43B89A'],
-    ['Afternoon','Position paper & next steps','Outline a joint position paper and plan the SIG’s recurring events','Community','#F0B44C']
-  ]}
-];
-const ORGANIZERS = [
-  ['AW','Amelie Wührl','IT University of Copenhagen, Denmark','#EF7B6C'],
-  ['AV','Aswathy Velutharambath','KU Leuven, Belgium','#43B89A'],
-  ['EB','Elisa Bassignana','IT University of Copenhagen, Denmark & Bocconi University, Italy','#F0B44C']
-];
-// Findings shown in the hero: [colour, headline, text, citation, link, related question]
-const FINDINGS = [
-  ['#EF7B6C','33–46%','of crowd workers on Amazon Mechanical Turk were estimated to have used LLMs to complete a summarization task.','Veselovsky, Horta Ribeiro & West (2023)','https://arxiv.org/abs/2306.07899','Q1 · Human data?'],
-  ['#43B89A','44%','of 155 surveyed researchers had seen LLM use in their crowdsourced data, and half of them were unsure what precautions to take.','Velutharambath et al. (2026)','https://arxiv.org/abs/2606.04924','Q1 · Human data?'],
-  ['#F0B44C','≈30% → ½','LLM use on Prolific was about 30%. Asking workers not to use LLMs and blocking copy-paste roughly halved it, but did not eliminate it.','Veselovsky et al. (2025)','https://arxiv.org/abs/2310.15683','Q1 · Human data?'],
-  ['#6C93E8','3 kinds','of LLM pollution in online studies: partial mediation, full delegation to AI agents, and spillover, where people change their behaviour because they expect bots.','Rilla et al. (2025)','https://arxiv.org/abs/2508.01390','Q2 · Changing humans'],
-  ['#EF7B6C','Flatter','language and reasoning: as LLMs become embedded in people’s lives, they risk homogenizing how we write and think.','Sourati, Ziabari & Dehghani (2026)','https://arxiv.org/abs/2508.01491','Q2 · Changing humans'],
-  ['#43B89A','A few choices','in how researchers prompt and set up LLM “silicon samples” can dramatically change how well they match real human data.','Cummins (2025)','https://arxiv.org/abs/2509.13397','Q3 · AI stand-ins'],
-  ['#F0B44C','Collapse','Models trained on model-generated data lose the tails of the original distribution: rare, human variation disappears.','Shumailov et al., Nature (2024)','https://doi.org/10.1038/s41586-024-07566-y','Q4 · What’s at stake']
-];
-const MARQUEE = ['Human data','Crowdsourcing','Annotation','Surveys','Human feedback','Synthetic participants','Data quality','Research integrity'];
-// =============================
-
-const C = ['#EF7B6C','#43B89A','#F0B44C','#6C93E8'];
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-
-// Findings deck
-const $ = id => document.getElementById(id);
-const pipsEl = $('pips'), N = FINDINGS.length;
-let cur = 0, timer = null;
-const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-FINDINGS.forEach((f, i) => { const b = el('button', 'pip'); b.type = 'button'; b.setAttribute('aria-label', 'Finding ' + (i + 1)); b.addEventListener('click', () => { show(i); stop(); }); pipsEl.append(b); });
-function render(i) {
-  const [color, big, text, cite, url, q] = FINDINGS[i];
-  $('finding').style.background = color;
-  $('back1').style.background = FINDINGS[(i + 1) % N][0];
-  $('back2').style.background = FINDINGS[(i + 2) % N][0];
-  $('fpos').textContent = 'From the literature · ' + String(i + 1).padStart(2, '0') + ' / ' + String(N).padStart(2, '0');
-  $('fq').textContent = q; $('fbig').textContent = big; $('ftext').textContent = text;
-  $('fcite').textContent = cite + ' ↗'; $('fcite').href = url;
-  [...pipsEl.children].forEach((p, k) => p.setAttribute('aria-current', k === i));
-}
-function show(i) {
-  cur = (i + N) % N;
-  if (reduced) return render(cur);
-  $('finding').classList.add('fade');
-  setTimeout(() => { render(cur); $('finding').classList.remove('fade'); }, 250);
-}
-function stop() { clearInterval(timer); timer = null; }
-$('prev').addEventListener('click', () => { show(cur - 1); stop(); });
-$('next').addEventListener('click', () => { show(cur + 1); stop(); });
-render(0);
-if (!reduced) timer = setInterval(() => show(cur + 1), 6500);
-
-// Marquee (doubled so it loops seamlessly)
-const marq = document.getElementById('marq');
-[...MARQUEE, ...MARQUEE].forEach(w => { const s = el('span', null, w + ' '); s.append(el('b', null, '✱')); marq.append(s); });
-
-// Questions
-const qg = document.getElementById('themeGrid');
-QUESTIONS.forEach(([bg, title, body], i) => {
-  const c = el('article', 'card'); c.style.background = bg;
-  c.append(el('span', 'mono', '0' + (i + 1)), el('h3', null, title), el('p', null, body));
-  qg.append(c);
-});
-
-// Program with day tabs
-const tabs = document.getElementById('tabs'), prog = document.getElementById('prog'), intro = document.getElementById('dayIntro');
-function showDay(n) {
-  [...tabs.children].forEach((b, i) => b.setAttribute('aria-selected', i === n));
-  intro.textContent = DAYS[n].intro;
-  prog.replaceChildren(...DAYS[n].items.map(([slot, title, desc, tag, color]) => {
-    const row = el('div', 'prow'), mid = el('div'), t = el('span', 'tag', tag);
-    mid.style.cssText = 'display:flex;flex-direction:column;gap:4px';
-    mid.append(el('div', 't', title), el('span', 'd', desc));
-    t.style.background = color;
-    const s = el('span', 'mono', slot); s.style.color = 'var(--muted)';
-    row.append(s, mid, t); return row;
-  }));
-}
-DAYS.forEach((d, i) => { const b = el('button', null, d.label); b.type = 'button'; b.setAttribute('role', 'tab'); b.addEventListener('click', () => showDay(i)); tabs.append(b); });
-showDay(0);
-
-// Organizers
-const pg = document.getElementById('peopleGrid');
-ORGANIZERS.forEach(([ini, name, aff, color], i) => {
-  const card = el('div', 'box'), av = el('div', 'avatar', ini), info = el('div');
-  card.style.gap = '16px';
-  av.setAttribute('aria-hidden', 'true'); av.style.background = color; av.style.borderRadius = i % 2 ? '50%' : '20px';
-  const n = el('span', 'display', name); n.style.fontSize = '21px'; n.style.letterSpacing = '-.01em';
-  info.style.cssText = 'display:flex;flex-direction:column;gap:4px';
-  info.append(n, el('span', 's', aff));
-  card.append(av, info); pg.append(card);
-});
-</script>
 </body>
 </html>
