@@ -55,11 +55,11 @@ nav a{color:var(--text);text-decoration:none;padding:12px 14px}
 
 /* ===== Sections ===== */
 .sec{padding-top:64px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px}
-.sec h2,.big{font-size:50px;line-height:1.02}
+.sec h2{font-size:50px;line-height:1.02}
 .sec-head{display:flex;flex-direction:column;gap:16px}
 
 /* ===== Hero ===== */
-.hero{padding-top:56px;padding-bottom:72px}
+.hero{padding-top:56px;padding-bottom:72px;align-items:center}
 .hero h1{font-size:80px;line-height:.96;letter-spacing:-.035em}
 .hero-copy{display:flex;flex-direction:column;gap:28px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
@@ -78,9 +78,9 @@ nav a{color:var(--text);text-decoration:none;padding:12px 14px}
 @keyframes drift{to{transform:translateX(-50%)}}
 
 /* ===== About ===== */
-.about{padding-top:112px;padding-bottom:48px}
-.about-text{display:flex;flex-direction:column;gap:18px;font-size:18px;line-height:1.65;color:var(--soft);padding-top:34px}
-.about-text p{margin:0}
+.hero-text{display:flex;flex-direction:column;gap:18px;font-size:18px;line-height:1.65;color:var(--soft)}
+.hero-text p{margin:0}
+.hero-text .statement{font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.01em;color:var(--text)}
 
 /* ===== Question cards ===== */
 .card{border-radius:28px;padding:28px;min-height:280px;display:flex;flex-direction:column;gap:14px;color:var(--ink);transition:transform .25s ease}
@@ -115,6 +115,8 @@ nav a{color:var(--text);text-decoration:none;padding:12px 14px}
 .people{padding-bottom:96px}
 .box{background:var(--panel);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:16px}
 .box .n{font-size:21px;letter-spacing:-.01em}
+.box a.n{color:var(--text);text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:5px}
+.box a.n:hover{color:var(--teal-t);text-decoration-color:currentColor}
 .box .s{font-size:15px;color:var(--muted);line-height:1.5}
 .avatar{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:var(--ink)}
 .avatar.round{border-radius:50%}
@@ -128,7 +130,7 @@ footer{border-top:1.5px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;j
   .wrap{padding-left:20px;padding-right:20px}
   .two{grid-template-columns:1fr;gap:32px}
   .hero h1{font-size:50px}
-  .sec h2,.big{font-size:36px}
+  .sec h2{font-size:36px}
   .tabs{flex-wrap:wrap;border-radius:24px}
   .prow{grid-template-columns:1fr;gap:8px}
   .info{padding:28px}
