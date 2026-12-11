@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
 </head>
@@ -21,11 +22,14 @@
 
 <header class="wrap">
   <a href="#top" class="logo"><span class="logo-dots" aria-hidden="true"><i class="bg-rose"></i><i class="bg-teal"></i><i class="bg-ochre"></i><i class="bg-lav"></i></span><span class="display logo-text">SIG·HDC</span></a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#questions">Focus</a><a href="#program">Program</a><a href="#venue">When &amp; where</a><a href="#people">Organizers</a></nav>
+  <div class="header-end">
+    <nav aria-label="Main"><a href="#about">About</a><a href="#questions">Focus</a><a href="#program">Program</a><a href="#venue">When &amp; where</a><a href="#people">Organizers</a></nav>
+    <button id="theme" type="button" class="theme-btn" hidden></button>
+  </div>
 </header>
 
 <main>
-<section id="top" class="wrap two hero">
+<section id="top" class="wrap hero">
   <div class="hero-copy">
     <div class="chips mono">
       <span class="chip chip-solid">Inaugural meeting</span>
@@ -39,26 +43,6 @@
       <a href="#about" class="btn btn-ghost">Why this SIG</a>
     </div>
   </div>
-  <div id="carousel" class="carousel" role="region" aria-roledescription="carousel" aria-label="Findings from the literature">
-    <div class="deck">
-      <div id="back2" class="back back-2 bg-ochre" aria-hidden="true"></div>
-      <div id="back1" class="back back-1 bg-teal" aria-hidden="true"></div>
-      <article id="finding" class="finding bg-rose" aria-live="polite">
-        <div class="fhead mono"><span id="fpos">From the literature</span><span id="fq" class="fq">Q1 · Human data?</span></div>
-        <span id="fbig" class="fbig">Already in the data</span>
-        <p id="ftext" class="ftext">Crowd workers already use LLMs to complete tasks, and many researchers have found LLM-written responses in their own crowdsourced data.</p>
-        <div id="fcites" class="fcites"><a class="fcite mono" href="https://arxiv.org/abs/2306.07899" target="_blank" rel="noopener">Veselovsky, Horta Ribeiro &amp; West (2023) ↗</a><a class="fcite mono" href="https://arxiv.org/abs/2606.04924" target="_blank" rel="noopener">Velutharambath et al. (2026) ↗</a></div>
-      </article>
-    </div>
-    <div class="controls">
-      <div id="pips" class="pips"></div>
-      <div class="ctrl-btns">
-        <button id="play" type="button" class="arrow play" aria-label="Pause findings">❚❚</button>
-        <button id="prev" type="button" class="arrow" aria-label="Previous finding">←</button>
-        <button id="next" type="button" class="arrow" aria-label="Next finding">→</button>
-      </div>
-    </div>
-  </div>
 </section>
 
 <div class="ticker" aria-hidden="true"><div class="tick">
@@ -68,7 +52,6 @@
 
 <section id="about" class="wrap two about">
   <div class="sec-head">
-    <span class="eyebrow c-rose">01 — Why this SIG</span>
     <h2 class="display big">Human data is the cornerstone of AI. Generative AI is changing how we collect it.</h2>
   </div>
   <div class="about-text">
@@ -78,7 +61,7 @@
 </section>
 
 <section id="questions" class="wrap sec">
-  <div class="sec-head"><span class="eyebrow c-teal">02 — Focus</span><h2 class="display">Four questions we'll tackle</h2></div>
+  <div class="sec-head"><h2 class="display">Focus</h2></div>
   <div class="grid">
     <article class="card bg-rose"><span class="mono">01</span><h3>What counts as human data?</h3><p>If AI assists participants’ writing, is the result still human data, and when do we need to detect or prevent such use?</p></article>
     <article class="card bg-teal"><span class="mono">02</span><h3>How does AI change the humans we collect data from?</h3><p>If generative AI shapes how people write and think, how does that affect survey responses or human-in-the-loop judgments?</p></article>
@@ -89,7 +72,7 @@
 
 <section id="program" class="wrap sec program">
   <div class="program-head">
-    <div class="sec-head"><span class="eyebrow c-ochre">03 — Preliminary program</span><h2 class="display">Agenda</h2></div>
+    <div class="sec-head"><h2 class="display">Preliminary Program</h2></div>
     <div class="tabs" role="tablist" aria-label="Workshop day">
       <button type="button" role="tab" id="tab-1" aria-controls="day-1" aria-selected="true">Day 1 · Thu 4 March</button>
       <button type="button" role="tab" id="tab-2" aria-controls="day-2" aria-selected="false" tabindex="-1">Day 2 · Fri 5 March</button>
@@ -119,10 +102,7 @@
 
 <section id="venue" class="wrap venue">
   <div class="info">
-    <div class="info-head">
-      <h2 class="display">The inaugural meeting at a glance</h2>
-      <span class="badge mono">Tentative</span>
-    </div>
+    <h2 class="sr-only">When &amp; where</h2>
     <div class="facts">
       <div class="fact"><span class="eyebrow c-rose">When</span><span class="h">4–5 March 2027</span><span class="s">Two days · dates tentative</span></div>
       <div class="fact"><span class="eyebrow c-teal">Where</span><span class="h">Copenhagen</span><span class="s">Denmark</span></div>
@@ -131,7 +111,7 @@
 </section>
 
 <section id="people" class="wrap sec people">
-  <div class="sec-head"><span class="eyebrow c-lav">04 — Organizers</span><h2 class="display">The organizing team</h2></div>
+  <div class="sec-head"><h2 class="display">The organizing team</h2></div>
   <div class="grid">
     <div class="box"><div class="avatar bg-rose" aria-hidden="true">AW</div><div class="stack-xs"><span class="display n">Amelie Wührl</span><span class="s">IT University of Copenhagen, Denmark</span></div></div>
     <div class="box"><div class="avatar round bg-teal" aria-hidden="true">AV</div><div class="stack-xs"><span class="display n">Aswathy Velutharambath</span><span class="s">KU Leuven, Belgium</span></div></div>
